@@ -41,6 +41,7 @@ The project includes:
 **To execute:**
 1. Download and extract the release folder from github
 2. Execute directly (ensure _internal directory is in current working directory):
+   *`chmod +x ./ev` may be required.*
    ```bash
    ./ev
    ```
