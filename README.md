@@ -29,6 +29,7 @@ The project includes:
 **To execute:**
 1. Download the source code from github
 2. `cd` into the project directory, and execute the following commands:
+   **Attension: Python 3.14 is required.**
    ```bash
    python -m venv venv
    ./venv/bin/python -m pip install -r requirements.txt
