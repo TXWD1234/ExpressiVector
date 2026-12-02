@@ -99,3 +99,21 @@ def appDebug():
 
 appDebug()
 #widgetDebug()
+
+def input_(thing: str) -> str:
+	return input(f"Please enter {thing}: ")
+
+# (second, frame)
+def findTimestamp(index: int) -> tuple[int, int]:
+	return index // 12, index % 12 * 2
+
+def findIndex(timestamp: tuple[int, int]) -> int:
+	return timestamp[0] * 12 + timestamp[1] // 2
+
+def printTimestamp(timestamp: tuple[int, int]):
+	print(f"{timestamp[0]}:{timestamp[1]}")
+
+#while True:
+#	#printTimestamp(findTimestamp(int(input_("index"))))
+#	print(findIndex((int(input_("second")), int(input_("frame")))))
+#
