@@ -29,9 +29,11 @@ The project includes:
 
 ## Pre-build binary
 *The pre-build binary attached is targeting Arch Linux x86_64 (7.2.7-arch1-1).*
+*In situation where your prefered operating system is not supported, an alternative solution may be execute from source.*
 **To execute:**
-1. Download and extract the release executable from github
-2. Execute directly:
+1. Download and extract the release folder for your respective operating system from github
+2. Execute directly (ensure _internal directory is in current working directory):
+   *`chmod +x ./ev` may be required.*
    ```bash
    ./ev
    ```
